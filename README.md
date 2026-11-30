@@ -1,6 +1,6 @@
 # ESP32 Quadcopter
 
-I assembled an F450 quadcopter with an ESP32 flight controller running [esp-fc](https://github.com/rtlopez/esp-fc). I wrote the ESP32-S3 transmitter that connects my Logitech F310 gamepad to the aircraft. It took off, hovered and flew outdoors under manual control with self-level stabilization.
+I assembled an F450 quadcopter with an ESP32 flight controller running [esp-fc](https://github.com/rtlopez/esp-fc). I wrote the ESP32-S3 transmitter that connects my Logitech F310 gamepad to the aircraft. It took off, hovered and flew outdoors under manual control with self-level stabilization. I also flew it with barometer altitude hold.
 
 **Project by Vraj Patel · July to August 2026** · Write-up and flight sim: [originalgoodusername.github.io/projects/quadcopter/](https://originalgoodusername.github.io/projects/quadcopter/)
 
